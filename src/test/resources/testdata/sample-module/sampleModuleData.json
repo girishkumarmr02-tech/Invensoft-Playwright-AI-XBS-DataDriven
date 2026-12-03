@@ -1,0 +1,4 @@
+[
+  { "testCaseId": "TC_SAMPLE_001", "referenceNumber": "REF-1001", "quantity": 5 },
+  { "testCaseId": "TC_SAMPLE_002", "referenceNumber": "REF-1002", "quantity": 12 }
+]

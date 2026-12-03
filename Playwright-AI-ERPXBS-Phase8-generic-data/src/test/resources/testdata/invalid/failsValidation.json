@@ -1,0 +1,8 @@
+[
+  { "testCaseId": "TC_BAD_001", "description": "No expected title", "loginPageTitle": "xbs-dcloud",
+    "expectedUrlPart": "#/x", "expectedTitle": "", "expectedMessage": "" },
+  { "testCaseId": "TC_BAD_002", "description": "Failure without a message", "loginPageTitle": "xbs-dcloud",
+    "expectedTitle": "xbs-dcloud", "expectedResult": "FAILURE" },
+  { "description": "Record without an ID", "loginPageTitle": "xbs-dcloud", "expectedTitle": "Dashboard",
+    "expectedUrlPart": "#/x" }
+]

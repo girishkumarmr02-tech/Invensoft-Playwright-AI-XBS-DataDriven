@@ -1,0 +1,4 @@
+[
+  { "testCaseId": "TC_DUP_001", "description": "first", "loginPageTitle": "t", "expectedTitle": "Dashboard", "expectedUrlPart": "#/x" },
+  { "testCaseId": "TC_DUP_001", "description": "second", "loginPageTitle": "t", "expectedTitle": "Dashboard", "expectedUrlPart": "#/x" }
+]

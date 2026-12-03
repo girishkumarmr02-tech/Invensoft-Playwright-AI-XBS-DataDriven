@@ -1,0 +1,122 @@
+[
+  {
+    "testCaseId": "TC_CCM_001",
+    "description": "Basic Details and one product, flat price",
+    "login": {
+      "loggedInUser": "ABC"
+    },
+    "basicDetails": {
+      "class": "Coffee Farmer Purchase Contract",
+      "pricing": "FLAT PRICE",
+      "billingLocation": "Mys Shipping Loc 1 with Weighbridge (MSL1)",
+      "shippingLocation": "Mys Shipping Loc 1 with Weighbridge (MSL1)",
+      "season": "Season 2026 - 2027",
+      "counterparty": "AMBERLEAF COFFEE TRADERS LTD (AMB-CP-001) - ACS-001 (ACS-001)",
+      "shipper": "AMBERLEAF COFFEE TRADERS LTD (AMB-CP-001) - ACS-001 (ACS-001)",
+      "cpRef1": "SUP-2026-00125",
+      "cpRef2": "PO-ABC-4587",
+      "exchangeLondonRobusta": "LONDON - ROBUSTA",
+      "exchangeLondonPriceCurrencyUom": "USD/MT",
+      "exchangeNewYork": "NEW YORK - ARABICA",
+      "exchangeNewYorkPriceCurrencyUom": "USC/LB",
+      "fixationBy": "SELLER'S CALL",
+      "fixationTerms": "Prior to 1st Notice Day",
+      "invoiceCurrency": "EUR",
+      "paymentTerms": "IMMEDIATE",
+      "paymentTermsDescription": "---Advance payment: 100% payment required before order processing or service commencement.",
+      "taxStructure": "GST 18%",
+      "withHoldingTaxStructure": "WHT 1%"
+    },
+    "productDetails": [
+      {
+        "product": "AC A",
+        "units": "200",
+        "packing": "50 Kg Jute Bags",
+        "qty": "3434",
+        "uom": "",
+        "noOfLots": "1000",
+        "price": "1220",
+        "targetType": "Arrival",
+        "targetDateRange": "today - today+1",
+        "tradeMonth": "Sep-2027",
+        "positionMonth": "Oct-2029",
+        "quality": "quality test",
+        "certificationPremium": "UTZ",
+        "sustainability": {
+          "certification": "4C",
+          "certificationPremium": "1",
+          "regulation": "EUDR1",
+          "regulationPremium": "2",
+          "valueAddition": "Carbon Compliance",
+          "valueAdditionPremium": "3"
+        }
+      }
+    ],
+    "commissionTypeSwitch": {
+      "row": 0,
+      "refNo": "12",
+      "flatAmount": {
+        "value": "12",
+        "currency": "INR"
+      },
+      "percentage": {
+        "value": "15"
+      },
+      "value": {
+        "value": "12",
+        "valueUnit": "INR/MT"
+      }
+    },
+    "deliveryTerms": {
+      "incoTerms": "DWH",
+      "portOfDischarge": "Hamburg",
+      "weightTerms": "Re Weights",
+      "place": "Uganda",
+      "podDescription": "Nhava Sheva Port, Maharashtra, India",
+      "arbitration": "AB",
+      "basisOfSale": "SAS - Repeat",
+      "finalDestination": "Busan",
+      "portOfLoading": "Busan",
+      "termsAndConditions": "The goods must meet the agreed quality.",
+      "polDescription": "Port of Santos, Sao Paulo, Brazil",
+      "countryOfOrigin": "China"
+    },
+    "validatedeliveryTerms": {
+      "portOfDischarge": "Busan",
+      "portOfLoading": "Busan"
+    },
+    "documents": {
+      "documentSet": "CERTIFICATES REQUIRED FOR ECC",
+      "select": [
+        "PREFERENTIAL ENTRY CERTIFICATE",
+        "INSURANCE CERTIFICATE",
+        "WEIGHT AND QUALITY CERTIFICATE",
+        "HEALTH PHYTOSANITARY AND NON-RADIATION CERTIFICATES",
+        "FUMIGATION CERTIFICATE",
+        "3/3 ORIGINAL BILL OF LADING AND COPY OF NON-NEGOTIABLE",
+        "PHYTOSANITARY CERTIFICATE",
+        "NON-RADIATION CERTIFICATE",
+        "CERTIFICATE OF ORIGIN"
+      ],
+      "deselect": [
+        "WEIGHT AND QUALITY CERTIFICATE",
+        "HEALTH PHYTOSANITARY AND NON-RADIATION CERTIFICATES",
+        "FUMIGATION CERTIFICATE"
+      ]
+    },
+    "remarks": {
+      "remarks": "Delivery should meet the agreed quality specifications.",
+      "instructions": "Price confirmed with supplier; pending manager approval.",
+      "internalRemarks": "Pack in 1 MT Big Bags and deliver to the designated warehouse."
+    },
+    "contract": {
+      "createdMessage": "CONTRACT CREATED SUCCESSFULLY.",
+      "pendingStatus": "Pending",
+      "pendingMenuItems": "Modify,Copy By Contract,Cancel"
+    },
+    "modify": {
+      "portOfLoading": "Geneva",
+      "portOfDischarge": "Houston"
+    }
+  }
+]

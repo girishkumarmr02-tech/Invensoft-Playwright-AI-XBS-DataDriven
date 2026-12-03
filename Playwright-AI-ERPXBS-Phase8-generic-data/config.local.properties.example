@@ -1,0 +1,3 @@
+# Copy to config.local.properties (git-ignored) and fill in. Environment variables XBS_USERNAME / XBS_PASSWORD win over this file.
+username=your.username@example.com
+password=your-password-here

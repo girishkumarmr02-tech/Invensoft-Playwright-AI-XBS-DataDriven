@@ -1,0 +1,26 @@
+[
+  {
+    "testCaseId": "TC_LOGIN_001",
+    "description": "Valid login lands on the Dashboard",
+    "url": "https://wepapp-xbsdcloud-qa-001-bzb9ayhabacwfbgq.centralindia-01.azurewebsites.net/",
+    "browser": "chrome",
+    "loginPageTitle": "xbs-dcloud",
+    "expectedUrlPart": "#/XA1602701",
+    "username": "",
+    "password": "",
+    "expectedTitle": "Dashboard",
+    "expectedMessage": ""
+  },
+  {
+    "testCaseId": "TC_LOGIN_002",
+    "description": "Wrong password shows the attempts-remaining message",
+    "url": "https://wepapp-xbsdcloud-qa-001-bzb9ayhabacwfbgq.centralindia-01.azurewebsites.net/",
+    "browser": "chrome",
+    "loginPageTitle": "xbs-dcloud",
+    "expectedUrlPart": "#/XA1602701",
+    "username": "",
+    "password": "qwer1234",
+    "expectedTitle": "xbs-dcloud",
+    "expectedMessage": "Invalid password. You have 2 attempts remaining."
+  }
+]

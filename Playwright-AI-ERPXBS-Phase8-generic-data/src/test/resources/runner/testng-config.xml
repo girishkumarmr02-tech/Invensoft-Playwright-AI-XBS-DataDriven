@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="XBS Playwright Automation Suite" verbose="1" parallel="classes" thread-count="2">
+    <listeners>
+        <listener class-name="com.invensoft.automation.listeners.ExtentReportListener"/>
+    </listeners>
+    <test name="Automation Tests">
+        <classes>
+            <class name="com.invensoft.automation.test.LoginPageTest"/>
+            <class name="com.invensoft.automation.test.DashBoardTest"/>
+        </classes>
+    </test>
+    <test name="Login BDD">
+        <classes>
+            <class name="com.invensoft.automation.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
